@@ -39,7 +39,9 @@ Github
 - Toimii projektin ja dokumennoinnin etusivuna.
 
 Arkkitehtuurikuva
+
 ![Arkkitehtuurikuva](documents/arkkitehtuurikuva.png)
 
 Posteri
+
 ![Posteri](documents/tlsposteri.png)
