@@ -38,5 +38,8 @@ Ubuntu Linux-palvelin
 Github
 - Toimii projektin ja dokumennoinnin etusivuna.
 
-Arkkitehtuurikuva (work in progress)
+Arkkitehtuurikuva
 ![Arkkitehtuurikuva](documents/arkkitehtuurikuva.png)
+
+Posteri
+![Posteri](documents/tlsposteri.png)
