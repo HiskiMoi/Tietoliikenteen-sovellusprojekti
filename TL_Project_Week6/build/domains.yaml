@@ -1,0 +1,7 @@
+default: TL_Project_Week6
+build_dir: C:/TL_Project_Week6/build
+domains:
+  - name: TL_Project_Week6
+    build_dir: C:/TL_Project_Week6/build/TL_Project_Week6
+flash_order:
+  - TL_Project_Week6

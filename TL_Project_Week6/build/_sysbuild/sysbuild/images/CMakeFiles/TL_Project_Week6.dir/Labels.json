@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/TL_Project_Week6/build/_sysbuild/sysbuild/images/CMakeFiles/TL_Project_Week6"
+		},
+		{
+			"file" : "C:/TL_Project_Week6/build/_sysbuild/sysbuild/images/CMakeFiles/TL_Project_Week6.rule"
+		},
+		{
+			"file" : "C:/TL_Project_Week6/build/_sysbuild/sysbuild/images/CMakeFiles/TL_Project_Week6-complete.rule"
+		},
+		{
+			"file" : "C:/TL_Project_Week6/build/_sysbuild/sysbuild/images/TL_Project_Week6-prefix/src/TL_Project_Week6-stamp/TL_Project_Week6-build.rule"
+		},
+		{
+			"file" : "C:/TL_Project_Week6/build/_sysbuild/sysbuild/images/TL_Project_Week6-prefix/src/TL_Project_Week6-stamp/TL_Project_Week6-configure.rule"
+		},
+		{
+			"file" : "C:/TL_Project_Week6/build/_sysbuild/sysbuild/images/TL_Project_Week6-prefix/src/TL_Project_Week6-stamp/TL_Project_Week6-download.rule"
+		},
+		{
+			"file" : "C:/TL_Project_Week6/build/_sysbuild/sysbuild/images/TL_Project_Week6-prefix/src/TL_Project_Week6-stamp/TL_Project_Week6-install.rule"
+		},
+		{
+			"file" : "C:/TL_Project_Week6/build/_sysbuild/sysbuild/images/TL_Project_Week6-prefix/src/TL_Project_Week6-stamp/TL_Project_Week6-mkdir.rule"
+		},
+		{
+			"file" : "C:/TL_Project_Week6/build/_sysbuild/sysbuild/images/TL_Project_Week6-prefix/src/TL_Project_Week6-stamp/TL_Project_Week6-patch.rule"
+		},
+		{
+			"file" : "C:/TL_Project_Week6/build/_sysbuild/sysbuild/images/TL_Project_Week6-prefix/src/TL_Project_Week6-stamp/TL_Project_Week6-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"TL_Project_Week6"
+		],
+		"name" : "TL_Project_Week6"
+	}
+}
