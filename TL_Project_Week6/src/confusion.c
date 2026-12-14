@@ -8,7 +8,7 @@
 
 static int CM[6][6];
 static int active_model = USE_RANDOM_FOREST;
-
+"K-means luokittelu"
 static int classify_kmeans(int x, int y, int z)
 {
     int best_class = 0;
